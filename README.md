@@ -8,7 +8,7 @@ dificult a learn to programing; and why have more time in learn. <p>
 
 You can reach me through:
 
-<a href="https://www.youtube.com/@alfredodejesusgutierrezgom1068">YouTube Channel</a><br>
+<a href="https://www.youtube.com/@frexus_dev">YouTube Channel</a><br>
 <a href="https://www.frexus.dev">My tech blog</a><br>
 <a href="https://www.linkedin.com/in/ajgutierrezg">linkedin</a><br>
 <a href="https://www.ajgutierr3z.tumblr.com/">Tumbrl</a><br>  
